@@ -3,13 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://github.com/RidaFlame/rimrberryshit",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --mode production",
-    "preview": "vite preview",
-    "deploy": "npm run build && gh-pages -d dist",
-    "deploy:gh": "npm run build && gh-pages -d dist"
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "react": "^18.2.0",
