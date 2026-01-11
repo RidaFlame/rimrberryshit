@@ -258,7 +258,7 @@ const Home = () => {
                 className="bg-white rounded-lg p-4 md:p-6 flex items-center justify-center shadow-md hover:shadow-xl transition-shadow duration-300"
               >
                 <img
-                  src={cert}
+                  src={getImagePath(cert)}
                   alt={`Certificate ${index + 1}`}
                   className="max-w-full h-auto object-contain"
                   onError={(e) => {

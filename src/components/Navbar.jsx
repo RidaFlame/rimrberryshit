@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Menu, X } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { getImagePath } from '../utils/imagePath';
 
 const Navbar = () => {
   const { t, i18n } = useTranslation();
@@ -68,7 +69,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 group">
             <img 
-              src="/images/logo/Logo.png" 
+              src={getImagePath('/images/logo/Logo.png')} 
               alt="Rimeberry groupe" 
               className="h-14 md:h-16 lg:h-20 w-auto object-contain"
               onError={(e) => {
